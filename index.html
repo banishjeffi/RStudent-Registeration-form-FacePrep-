@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+
+<style>
+body {
+    background-image: url('https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+}
+
+h1, h3 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    color: #555;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    width: auto;
+    margin: 10px 5px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 4px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+button.reset {
+    background: #f44336;
+}
+</style>
+
+</head>
+
+<body>
+
+
+
+<form>
+<h1>Student Registration Form</h1>
+
+<label>Name:</label><br>
+<input type="text"><br><br>
+
+<label>Age:</label><br>
+<input type="number"><br><br>
+
+<label>Roll No:</label><br>
+<input type="text"><br><br>
+
+<label>Registeration No:</label><br>
+<input type="text"><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<br><br>
+
+<h3>10th School Details</h3>
+
+<label>School Name:</label><br>
+<input type="text"><br><br>
+
+<label>Mark:</label><br>
+<input type="number"><br><br>
+
+<h3>11th School Details</h3>
+
+<label>School Name:</label><br>
+<input type="text"><br><br>
+
+<label>Course Stream:</label><br>
+<select>
+<option>Computer Science</option>
+<option>Commerce</option>
+<option>Biology</option>
+</select><br><br>
+
+<label>11th Mark:</label><br>
+<input type="number"><br><br>
+
+<h3>12th Details</h3>
+
+<label>School Name:</label><br>
+<input type="text"><br><br>
+
+<label>Mark:</label><br>
+<input type="number"><br><br>
+
+<h3>College Details</h3>
+
+<label>College Name:</label><br>
+<input type="text"><br><br>
+
+<label>Branch:</label><br>
+<select>
+<option>Engineering</option>
+<option>Computer Science</option>
+<option>Arts</option>
+<option>B.COM</option>
+</select><br><br>
+
+<label>Timing:</label><br>
+<input type="time"><br><br>
+
+<label>Skills:</label><br>
+<input type="checkbox"> Front end
+<input type="checkbox"> Back end
+<input type="checkbox"> Full stack
+<input type="checkbox"> Python
+<br><br>
+
+<button class="submit">Register</button>
+<button class="reset" type="reset">Clear</button>
+
+</form>
+
+</body>
+</html>
